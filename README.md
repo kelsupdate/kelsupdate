@@ -5,7 +5,7 @@
     <img src="https://www.gitskins.com/api/section/hero?username=kelsupdate&theme=github-dark" alt="kelsupdate hero section" />
   </picture>
 </p>
-## About Me
+### About Me
 Shapes the short profile story and positioning.
 <p align="center">
   <picture>
@@ -13,7 +13,7 @@ Shapes the short profile story and positioning.
     <img src="https://www.gitskins.com/api/section/about?username=kelsupdate&theme=github-dark" alt="kelsupdate about section" />
   </picture>
 </p>
-## Skills
+###Skills
 Selected stack and skill badges will be generated from the GitHub profile and README strategy.
 <p align="center">
   <picture>
